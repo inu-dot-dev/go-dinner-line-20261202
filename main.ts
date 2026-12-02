@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/** The entry: one sentence, at most 180 characters, arguing an unpopular food opinion. */
+/** The entry: one sentence, 101 chars, arguing an unpopular food opinion. */
 const LINE =
   "Mushrooms are wet sponges grown in the dark, and charging extra for them on pizza is a landlord move.";
 
